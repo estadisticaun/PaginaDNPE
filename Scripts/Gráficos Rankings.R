@@ -288,7 +288,7 @@ Msj <- paste0("Periodo: 2011-", Uyear)
 
 USapiens <- Plot.Series(datos = USapiensDF, 
                               categoria = "USAPIENS", 
-                              col = c("#8cc63f", "#f15a24", "#93278f"),
+                              col = c('#d7191c','#fdae61','#008837','#7b3294','#2c7bb6'),
                               invertir = TRUE,
                               libreria = "highcharter",
                               titulo = "Evolución posiciones de las sedes de la UNAL en el Ranking U-Sapiens",
